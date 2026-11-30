@@ -18,6 +18,11 @@
 #define TYPE_ANSWER 9       // "Eu sou maior, cale-se" (resposta ao Election)
 #define TYPE_COORDINATOR 10 // "Eu venci, sou o novo líder"
 
+// Redirecionamento de cliente e transferência de estado entre réplicas
+#define TYPE_REDISCOVER 11   // "não sou o líder / não te conheço": cliente deve refazer a descoberta
+#define TYPE_STATE_CLIENT 12 // transferência de estado: uma entrada da tabela de clientes
+#define TYPE_STATE_STATS 13  // transferência de estado: estatísticas globais
+
 #define SALDO_INICIAL 100
 
 typedef struct {
