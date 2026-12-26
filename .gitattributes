@@ -1,0 +1,3 @@
+# Linux line endings everywhere: the code, the Makefile and the script run in Linux containers
+* text=auto eol=lf
+*.pdf binary
